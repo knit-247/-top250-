@@ -1,0 +1,213 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<!--head start-->
+<head>
+<!--meta tag start-->
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+<meta name="author" content="">
+<meta name="copyright" content="">
+
+<!--title-->
+<title></title>
+<!--title end-->
+
+<link rel="icon" href="{{ url_for('static', filename='assets/images/favicon.png') }}" type="image/png">
+
+<!-- stylesheet start -->
+<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='assets/css/style.css') }}">
+
+</head>
+<!--head end-->
+
+<body>
+<!--header start-->
+<header>
+	<!-- Start Navigation -->
+	<nav class="navbar navbar-default bootsnav clearfix navbar-sticky ">
+
+		<!-- Start Top Search -->
+		<div class="top-search">
+			<div class="container">
+				<div class="input-group">
+					<span class="input-group-addon"><i class="fa fa-search"></i></span>
+					<input type="text" class="form-control" placeholder="Search">
+					<span class="input-group-addon close-search"><i class="fa fa-times"></i></span>
+				</div>
+			</div>
+		</div>
+		<!-- End Top Search -->
+
+		<div class="container">            
+			<!-- Start Atribute Navigation -->
+			<div class="attr-nav">
+				<ul>
+					<li class="search"><a href="#"><i class="fa fa-search"></i></a></li>
+				</ul>
+			</div>
+			<!-- End Atribute Navigation -->
+
+			<!-- Start Header Navigation -->
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+					<i class="fa fa-bars"></i>
+				</button>
+				<a class="navbar-brand" href="index.html"><img src="static/assets/images/logo.png" class="logo" alt=""></a>
+			</div>
+			<!-- End Header Navigation -->
+
+			<!-- Collect the nav links, forms, and other content for toggling -->
+			<div class="collapse navbar-collapse" id="navbar-menu">
+				<ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
+					<li class="active"><a href="/index">首页</a></li>
+					<li><a href="/movie">电影</a></li>
+					<li><a href="/score">评分</a></li>
+					<li><a href="/word">词云</a></li>
+
+				</ul>
+			</div><!-- /.navbar-collapse -->
+		</div>   
+	</nav>
+
+<!-- counter end -->
+
+	<!-- End Navigation -->
+</header>
+<!--header end-->
+
+<!--slider start-->
+<div id="bsufinance-banner-slider" data-ride="carousel" class="carousel slide carousel-fade">
+	<!-- Wrapper for slides-->
+	<div class="carousel-inner">
+		<div style="background-image: url(static/assets/images/slider/1.jpg);background-position: center ;" class="item active slide-1">
+			<div class="container">
+				<div class="carousel-caption">
+					<div class="content text-center">
+						<h2>想做什么就做</h2>
+						<p></p>
+						<div class="slider-btn">
+							<a  href="#" class="bsufinance-btn">这一段我也不知道写什么<span class="btn-shape"></span></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div style="background-image: url(static/assets/images/slider/2.jpg);background-position: center ;" class="item slide-2">
+			<div class="container">
+				<div class="carousel-caption">
+					<div class="content text-center">
+						<h2>我老想看电影了</h2>
+						<p></p>
+						<div class="slider-btn">
+							<a  href="#" class="bsufinance-btn">来康好康的<span class="btn-shape"></span></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- Controls-->
+	<a href="#bsufinance-banner-slider" role="button" data-slide="prev" class="left carousel-control"><i class="fa fa-angle-left"></i><span class="sr-only">Previous</span></a>
+	<a href="#bsufinance-banner-slider" role="button" data-slide="next" class="right carousel-control"><i class="fa fa-angle-right"></i><span class="sr-only">Next</span></a>
+</div>
+<!--大标题部分-->
+<div class="clearfix"></div>
+<section class="team section">
+	<div class="container">
+		<div class="row">
+			<div class="sec-title text-center">
+				<h2>豆瓣电影Top250数据分析</h2>
+				<p>应用python爬虫，Flask框架，Echarts,WordCloud等技术实现</p>
+				<span class="colorborder"></span></div>
+			</div></div>
+</section>
+
+<section class="bsufinance-counter section" style="background: url(static/assets/images/background/callus.jpg) no-repeat;">
+	<div class="counter-overlay"></div>
+	<div class="container ">
+		<div class="row clearfix ">
+			<!--Column-->
+			<div class="col-md-3 col-sm-6 ">
+                <a href="/score"><div class="counter-area ">
+					<div class="icon-counter ">
+						<i class="fa fa-briefcase "></i>
+					</div>
+					<h3 class="counter ">1</h3>
+					<h4>评分统计</h4>
+				</div></a>
+			</div>
+            <div class="col-md-3 col-sm-6 ">
+                <a href="/movie">	<div class="counter-area ">
+					<div class="icon-counter ">
+						<i class="fa fa-code "></i>
+					</div>
+					<h3 class="counter ">250</h3>
+					<h4>经典电影</h4>
+				</div></a>
+			</div>
+
+			<div class="col-md-3 col-sm-6 ">
+                <a href="/word"><div class="counter-area ">
+					<div class="icon-counter ">
+						<i class="fa fa-heartbeat "></i>
+					</div>
+					<h3 class="counter ">5693</h3>
+					<h4>词汇统计</h4>
+				</div></a>
+			</div>
+            
+			<div class="col-md-3 col-sm-6 ">
+                <a href="/future"><div class="counter-area ">
+					<div class="icon-counter ">
+						<i class="fa fa-trophy "></i>
+					</div>
+					<h3 class=" ">let's go!</h3>
+					<h4>展望未来</h4>
+				</div></a>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+
+
+
+<!--Footer Bottom-->
+<div class="footer-bottom">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-6 col-sm-6">
+				<div class="text text-left">Copyright &copy; 2018.Company name All rights reserved.<a target="_blank" href="http://sc.chinaz.com/moban/">&#x7F51;&#x9875;&#x6A21;&#x677F;</a></div>
+			</div>
+
+		</div>
+	</div>
+</div>
+
+<!-- scroll top -->
+<a class="scroll-top fa fa-angle-up" href="javascript:void(0)"></a>
+<!-- srolltop end -->
+
+<!-- js library start -->
+<script  src="static/assets/js/jquery-3.2.1.min.js"></script>
+<script  src="static/assets/js/bootstrap.min.js"></script>
+<script  src="static/assets/js/owl.carousel.min.js"></script>
+<script  src="static/assets/js/bootsnav.min.js"></script>
+<script  src="static/assets/js/jquery.mixitup.min.js"></script>
+<script  src="static/assets/js/waypoints.min.js"></script>
+<script  src="static/assets/js/jquery.counterup.min.js"></script>
+<script  src="static/assets/js/jquery.magnific-popup.min.js"></script>
+<script  src="static/assets/js/wow.js"></script>
+<script  src="static/assets/js/script.js"></script>
+
+<!-- js library end -->
+
+</body>
+
+</html>
